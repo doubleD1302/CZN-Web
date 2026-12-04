@@ -1,3 +1,5 @@
+/* Asset URLs are relative to the built stylesheet (dist/chunks/*.css), so '../assets/...'
+   resolves to <site>/assets/... on any subpath (e.g. GitHub Pages /CZN-Web/). */
 :root {
   /* Authentic Chaos Zero Nightmare disciplined dark-tactical palette */
   --czn-void: #07080a;
@@ -802,7 +804,7 @@ button {
   width: 56px;
   height: 56px;
   transform: translateY(-50%);
-  background-image: var(--asset-ring-off);
+  background-image: url('../assets/ui/ring_off.png');
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
@@ -871,7 +873,7 @@ button {
   position: absolute;
   inset: -6px -18px;
   z-index: -1;
-  background-image: var(--asset-story-ribbon);
+  background-image: url('../assets/ui/btn_story_option.png');
   background-position: left center;
   background-size: 100% 100%;
   background-repeat: no-repeat;
@@ -1322,7 +1324,7 @@ button {
   flex: 1;
   height: 12px;
   max-width: 340px;
-  background-image: var(--asset-diagonal-stripe);
+  background-image: url('../assets/ui/diagonal_stripe.png');
   background-repeat: repeat-x;
   background-position: left center;
   opacity: 0.16;
@@ -1926,7 +1928,7 @@ button {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: var(--asset-ring-off);
+  background-image: url('../assets/ui/ring_off.png');
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
@@ -1940,7 +1942,7 @@ button {
 }
 
 .czn-step-ring--active::after {
-  background-image: var(--asset-ring-on);
+  background-image: url('../assets/ui/ring_on.png');
   opacity: 0.96;
   transform: rotate(90deg);
 }
@@ -2057,7 +2059,7 @@ button {
   position: absolute;
   inset: -44px 0;
   z-index: 0;
-  background-image: var(--asset-ark-storm);
+  background-image: url('../assets/art/ark-storm.webp');
   background-position: center;
   background-size: cover;
   opacity: 0.28;
@@ -2199,7 +2201,7 @@ button {
   top: 8px;
   width: 7px;
   height: 7px;
-  background-image: var(--asset-deco-arrow);
+  background-image: url('../assets/ui/deco_arrow_line.png');
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
@@ -2413,7 +2415,7 @@ button {
 .czn-footer-art {
   position: absolute;
   inset: -34px 0 0;
-  background-image: var(--asset-solar-wings);
+  background-image: url('../assets/art/solar-wings.webp');
   background-position: center 62%;
   background-size: cover;
   background-repeat: no-repeat;
