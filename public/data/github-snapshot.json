@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "repository": "doubleD1302/CZN-VH",
+  "tagName": "releases-1.0",
+  "releaseName": "1.9.10",
+  "htmlUrl": "https://github.com/doubleD1302/CZN-VH/releases/tag/releases-1.0",
+  "publishedAt": "2026-10-15T16:20:31Z",
+  "lastUpdatedAt": "2026-12-03T21:08:28Z",
+  "syncedAt": "2026-12-04T01:35:39.636Z",
+  "releaseBody": "Bản cập nhật ứng dụng Android 1.9.10 (Shizuku và Local ADB) nâng cấp trải nghiệm sử dụng gọn gàng, thân thiện hơn (giữ nguyên bản dịch Tiếng Việt 2.2 và ứng dụng Windows 2.1.27 hiện hành):\n\n- Hộp thoại Trợ lý Chibi mới: Thiết kế tối đồng bộ với giao diện game, sắp xếp lại đỡ rối mắt, dễ hiểu mà vẫn đủ tính năng báo lỗi hình ảnh, báo phần chưa dịch, sửa lỗi, sao chép mã lỗi, nhắn hỗ trợ và bảng tri ân.\n- Hộp thoại Local ADB mới: Giao diện gọn gàng, dễ theo dõi; hướng dẫn và lưu ý cho máy OPPO, Realme, Xiaomi được thu gọn 1 chạm.\n- Kết nối Local ADB nhanh: Với máy đã từng ghép nối, chỉ cần bật Gỡ lỗi không dây và bấm Kết nối nhanh, không cần nhập lại mã 6 số.\n- Tự tắt gỡ lỗi sau khi cài xong: Tự động tắt Gỡ lỗi không dây và USB ngay khi cài Việt hóa thành công để vào game an toàn hơn.\n- Vui lòng mở Shizuku và bấm Khởi động lại sau khi cài đặt APK mới.",
+  "translationVersion": "2.2",
+  "snapshotVersion": "2.2",
+  "windows": {
+    "platform": "windows",
+    "variant": "Windows PC",
+    "version": "2.1.27",
+    "code": 20127,
+    "fileName": "CZN_VietHoa_Windows_2.1.27.exe",
+    "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_VietHoa_Windows_2.1.27.exe",
+    "size": 105720832,
+    "sha256": "0eaedf67a3e9acddba9b0fc0bbdc28a9d47a19cfefabddaa0befcd9e0a9fe1a6",
+    "downloadCount": 9,
+    "updatedAt": "2026-12-03T18:52:26Z",
+    "channelSigned": true,
+    "translationPack": {
+      "version": "2.2",
+      "code": 20200,
+      "fileName": "CZN_Windows_Translation_v2.2.zip",
+      "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_Windows_Translation_v2.2.zip",
+      "size": 53949525,
+      "sha256": "d35d7dda8f031f1e9bd73a090ffd255b1dee02c95c81b4364caf743ef3730429",
+      "downloadCount": 9,
+      "updatedAt": "2026-12-03T18:52:09Z"
+    }
+  },
+  "androidLocalAdb": {
+    "platform": "android-localadb",
+    "variant": "Android",
+    "version": "1.9.10",
+    "code": 10910,
+    "minPatcher": 10909,
+    "fileName": "CZN_VietHoa_LocalADB_v1.9.10.apk",
+    "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_VietHoa_LocalADB_v1.9.10.apk",
+    "size": 134873283,
+    "sha256": "23cb90572b6883df36ed99391ca17a74b088490ec07081c8a9b54d9315a35277",
+    "downloadCount": 33,
+    "updatedAt": "2026-12-03T21:08:28Z",
+    "channelSigned": true,
+    "translationPack": {
+      "version": "2.2",
+      "code": 20200,
+      "fileName": "CZN_Android_v2.2.cznpatch",
+      "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_Android_v2.2.cznpatch",
+      "size": 39546047,
+      "sha256": "6f5d3bc60e83a18917ff3df6b6b9334d1b2330dd9f446cc9e8c8f2822b4ab919",
+      "downloadCount": 27,
+      "updatedAt": "2026-12-03T18:51:58Z"
+    }
+  },
+  "notice": {
+    "enabled": true,
+    "id": "notice-20261204-v2200",
+    "title": "Bản Việt hóa 2.2 đã ra mắt!",
+    "body": "Bản cập nhật Việt hóa 2.2 cho Chaos Zero Nightmare đã sẵn sàng trên cả Android và Windows.\n\n1. Nội dung Việt hóa mới (v2.2)\n• Cập nhật đầy đủ nội dung game mới nhất: nhân vật Dahlia, cộng sự Edelyn, cốt truyện chính và phụ Chương 6, sự kiện Dahlia, Tin nhắn Ark, Thăm viếng, Hảo cảm, Tư vấn và boss Khe Nứt Lớn.\n• Tên thẻ bài và kỹ năng giữ nguyên tiếng Anh để dễ tra cứu; toàn bộ mô tả, hướng dẫn và hội thoại đều bằng tiếng Việt tự nhiên.\n\n2. Ứng dụng Android mới (v1.9.9)\n• Làm mới toàn bộ giao diện theo phong cách gốc của game, gọn gàng, dễ dùng và giữ nguyên hình nền kỷ niệm.\n• Thêm trung tâm hướng dẫn sửa lỗi chi tiết cho nhiều dòng máy (Xiaomi, Samsung, OPPO, Vivo...), chuyển cảnh mượt mà hơn và sửa lỗi hiển thị chữ tiếng Nhật (日本語).\n\n3. Ứng dụng Windows mới (v2.1.27)\n• Tương thích phiên bản game mới nhất và tự động cập nhật bản dịch 2.2 ngay trong ứng dụng.\n\nLưu ý khi cập nhật trên Android:\n• Vui lòng mở Shizuku và bấm Khởi động lại sau khi cài đặt APK mới.\n• Sau khi cài bản dịch, mở game và chọn ngôn ngữ văn bản là 日本語 (Tiếng Nhật) để hiển thị Tiếng Việt.\n\nNếu gặp sự cố tải tự động, bạn có thể tải trực tiếp bản mới nhất tại: https://github.com/doubleD1302/CZN-VH/releases/latest",
+    "updatedAt": "2026-12-04T01:35:00.000Z"
+  },
+  "progress": {
+    "textApplied": 115667,
+    "storyApplied": 77623,
+    "sourceNeedsReview": 0
+  },
+  "translationSnapshotSha256": "d0742f9f1178de5d8f1ece2332f66cd4d958b3caaa0fe87d70362d01d2837c94"
+}

@@ -1,0 +1,784 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-04T08:12:11.624225+07:00",
+  "read_only_game_archive": true,
+  "manifest_ssra_sha256": "fda09b1cea121ff764de53d11ec3f754402db2ed83679528ee24e83d291eb34c",
+  "asset_count": 58,
+  "total_bytes": 6762625,
+  "assets": [
+    {
+      "kind": "ssra_decoded_art",
+      "source": "manifest.ssra::background/story/bg_captainoffice_night.sct",
+      "source_chunks": [
+        "base_b07_0.ssrc"
+      ],
+      "source_sha256": "3a99b90f85b056c3ff7c02105f345e66af0a359518e848a8f56bc32ad9d75da7",
+      "decode": {
+        "sct_format_id": 40,
+        "codec": "ASTC_4x4",
+        "lz4_compressed": false,
+        "padded_size": [
+          1892,
+          812
+        ],
+        "actual_size": [
+          1890,
+          810
+        ]
+      },
+      "transform": "decode_sct2 -> RGB WebP (q=88)",
+      "output": "public/assets/art/windows-bridge.webp",
+      "size_px": [
+        1890,
+        810
+      ],
+      "bytes": 146674,
+      "output_sha256": "aeb5b65c9be0fce77689df32252e1408d00720b108ef791ef61b14ce40bdfc09"
+    },
+    {
+      "kind": "ssra_decoded_art",
+      "source": "manifest.ssra::background/bg_zero_system_chaos.sct",
+      "source_chunks": [
+        "base_b16_0.ssrc"
+      ],
+      "source_sha256": "f344b7344440843db43b36f47ce83777ec42b69525f19bf5bbc4a439a57a6265",
+      "decode": {
+        "sct_format_id": 40,
+        "codec": "ASTC_4x4",
+        "lz4_compressed": false,
+        "padded_size": [
+          1604,
+          724
+        ],
+        "actual_size": [
+          1600,
+          720
+        ]
+      },
+      "transform": "decode_sct2 -> RGB WebP (q=88)",
+      "output": "public/assets/art/android-zerosystem.webp",
+      "size_px": [
+        1600,
+        720
+      ],
+      "bytes": 65140,
+      "output_sha256": "943f70ac29dafdea16970d88b5700866fc1a341cd764719a29ae4adb9359bd1e"
+    },
+    {
+      "kind": "ssra_decoded_art",
+      "source": "manifest.ssra::background/story/illust_main_part1_ch01_05.sct",
+      "source_chunks": [
+        "base_b04_0.ssrc"
+      ],
+      "source_sha256": "bb207c413f0c7d73c75fa936a926f6b4c8bf4b0e29730fd94949a71a524aac4b",
+      "decode": {
+        "sct_format_id": 40,
+        "codec": "ASTC_4x4",
+        "lz4_compressed": false,
+        "padded_size": [
+          2000,
+          900
+        ],
+        "actual_size": [
+          2000,
+          900
+        ]
+      },
+      "transform": "decode_sct2 -> RGB WebP (q=88)",
+      "output": "public/assets/art/ark-storm.webp",
+      "size_px": [
+        2000,
+        900
+      ],
+      "bytes": 86928,
+      "output_sha256": "7fe72ed46947e24b817ac6f383979d6ae5eb112e1433227a157a5445ba89a6ab"
+    },
+    {
+      "kind": "ssra_decoded_art",
+      "source": "manifest.ssra::background/story/illust_main_part1new_ch05_01.sct",
+      "source_chunks": [
+        "base_b09_0.ssrc"
+      ],
+      "source_sha256": "16add2102d927a37ee4b7a651c5c3044287ce01bfb0ef2ea03279219f0b4a27e",
+      "decode": {
+        "sct_format_id": 40,
+        "codec": "ASTC_4x4",
+        "lz4_compressed": false,
+        "padded_size": [
+          1892,
+          812
+        ],
+        "actual_size": [
+          1890,
+          810
+        ]
+      },
+      "transform": "decode_sct2 -> RGB WebP (q=88)",
+      "output": "public/assets/art/solar-wings.webp",
+      "size_px": [
+        1890,
+        810
+      ],
+      "bytes": 87792,
+      "output_sha256": "c0a22e330a174cd15cc1853e4a6b1435098b56c6d13f7f93d6eedc02a8d8405e"
+    },
+    {
+      "kind": "ssra_decoded_ui_fx",
+      "source": "manifest.ssra::img/img_season_pass_symbol_zero.sct",
+      "source_chunks": [
+        "base_b15_0.ssrc"
+      ],
+      "source_sha256": "497bbc53233321e07e4d59c00b39abedba199a375d6bf6ec5e545ba21c93fb11",
+      "decode": {
+        "sct_format_id": 40,
+        "codec": "ASTC_4x4",
+        "lz4_compressed": true,
+        "padded_size": [
+          204,
+          204
+        ],
+        "actual_size": [
+          200,
+          200
+        ]
+      },
+      "transform": "decode_sct2 -> RGBA PNG (optimize=True)",
+      "output": "public/assets/ui/symbol_zero.png",
+      "size_px": [
+        200,
+        200
+      ],
+      "bytes": 66957,
+      "output_sha256": "e5d377f6be928a39f4910952895863d67a6a47c12bd911783419a835bfb2e926"
+    },
+    {
+      "kind": "ssra_decoded_ui_fx",
+      "source": "manifest.ssra::img/deco_arena_hof_circle.sct",
+      "source_chunks": [
+        "base_b07_0.ssrc"
+      ],
+      "source_sha256": "5f1e2ebda063f1c138a7a8b884603659fbc711f4fdcd5cf72328ea07cb10f682",
+      "decode": {
+        "sct_format_id": 40,
+        "codec": "ASTC_4x4",
+        "lz4_compressed": true,
+        "padded_size": [
+          368,
+          364
+        ],
+        "actual_size": [
+          366,
+          360
+        ]
+      },
+      "transform": "decode_sct2 -> RGBA PNG (optimize=True)",
+      "output": "public/assets/ui/deco_astrolabe_arc.png",
+      "size_px": [
+        366,
+        360
+      ],
+      "bytes": 38517,
+      "output_sha256": "2611f3fcc9674f42e212102b579c2316637ec3879d801ab0c87199f018f41b52"
+    },
+    {
+      "kind": "ssra_game_video",
+      "source": "manifest.ssra::video/encounter/fhd/disaster_s02_eternal_flame.mp4",
+      "source_chunks": [
+        "base_b18_0.ssrc"
+      ],
+      "source_sha256": "66782829084e1852b40260e8b95f46c56f50e4e6a78fd739fdc85c6e6d75ab61",
+      "transform": "verbatim extract (read-only)",
+      "output": "public/assets/video/eclipse-rift.mp4",
+      "bytes": 726010,
+      "output_sha256": "66782829084e1852b40260e8b95f46c56f50e4e6a78fd739fdc85c6e6d75ab61"
+    },
+    {
+      "kind": "ssra_game_shader",
+      "source": "manifest.ssra::system/program/electrocardiogram.frag",
+      "source_chunks": [
+        "base_b18_0.ssrc"
+      ],
+      "source_sha256": "2abcb344b94b1fe3a480afd55b7c27fba4aaa423319abec0d503614be525e99c",
+      "transform": "verbatim extract (read-only)",
+      "output": "public/assets/shaders/electrocardiogram.frag",
+      "bytes": 8842,
+      "output_sha256": "2abcb344b94b1fe3a480afd55b7c27fba4aaa423319abec0d503614be525e99c"
+    },
+    {
+      "kind": "hero_keyart",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/anniversary_landscape.jpg",
+      "source_sha256": "2297279672e943ea6cc05c56f384fdc78bafc920444ba3d303ec49e6e6905ee8",
+      "output": "public/assets/art/hero-keyart.webp",
+      "size_px": [
+        1920,
+        1080
+      ],
+      "bytes": 390606,
+      "output_sha256": "b7f574e98d4a3139cef7fea31ae710d0fef08d5f57a710245d5f62fa6f33d4c4"
+    },
+    {
+      "kind": "hero_keyart",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/anniversary_portrait.png",
+      "source_sha256": "6305b8fc46dd7e39836eb24bf7da5dc485027b81bf566ac964cc086cc81340f0",
+      "output": "public/assets/art/hero-portrait.webp",
+      "size_px": [
+        941,
+        1672
+      ],
+      "bytes": 412056,
+      "output_sha256": "9af80b03727a219bf64f006e6fcbb521ead0e953f16b812f522564efd165e4c2"
+    },
+    {
+      "kind": "brand_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/app_icon.png",
+      "source_sha256": "2c606ed18c8bb8a1538bf74203bc48ed2c3c49acb6a717178a9cb89e652acccc",
+      "output": "public/assets/brand/app-icon.png",
+      "size_px": [
+        256,
+        256
+      ],
+      "bytes": 63356,
+      "output_sha256": "766ddc84227c4509a97df33d8a6202d5f46fc7e712d52d5e708461fbba46565c"
+    },
+    {
+      "kind": "favicon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/app_icon.png",
+      "source_sha256": "2c606ed18c8bb8a1538bf74203bc48ed2c3c49acb6a717178a9cb89e652acccc",
+      "output": "public/favicon.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "bytes": 6182,
+      "output_sha256": "55c841126a5802e318fe5017cbf00081479ec0cdc534a28ae1ab3dcdfe2e5959"
+    },
+    {
+      "kind": "companion_mascot",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/companion_still.png",
+      "source_sha256": "e0bbd605b713362577bd188147cb7ebb765abd809a44783015445b07699bdbec",
+      "output": "public/assets/brand/companion.png",
+      "size_px": [
+        256,
+        256
+      ],
+      "bytes": 58402,
+      "output_sha256": "7acd643dd02220c931139668dd34685ae61c9f72e4465458803b2cd85b15ecc2"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/logo_czn_stacked.png",
+      "source_sha256": "4416a05305f1e92cd056345f3446fcb59291a1ae01f57c06b830f171e08fb890",
+      "output": "public/assets/ui/logo_czn_stacked.png",
+      "size_px": [
+        557,
+        200
+      ],
+      "bytes": 23029,
+      "output_sha256": "4416a05305f1e92cd056345f3446fcb59291a1ae01f57c06b830f171e08fb890"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/logo_czn_mark.png",
+      "source_sha256": "385beefab7588ad37ce343dacdaa4b879ce7010f94d25663502ef6fe9451d22b",
+      "output": "public/assets/ui/logo_czn_mark.png",
+      "size_px": [
+        191,
+        256
+      ],
+      "bytes": 4157,
+      "output_sha256": "385beefab7588ad37ce343dacdaa4b879ce7010f94d25663502ef6fe9451d22b"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/emblem_nightmare.png",
+      "source_sha256": "8a2c7fe8b4ac291dc83283df13c0e2fe6c4cf7c63c1dbb43df14ff45133e8565",
+      "output": "public/assets/ui/emblem_nightmare.png",
+      "size_px": [
+        600,
+        600
+      ],
+      "bytes": 49213,
+      "output_sha256": "8a2c7fe8b4ac291dc83283df13c0e2fe6c4cf7c63c1dbb43df14ff45133e8565"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/btn_round_orange.png",
+      "source_sha256": "89a945ac959b11581ec6c434e4f5a1c9d3867d40cb1eb9cea8a65e15b7583fc5",
+      "output": "public/assets/ui/btn_round_orange.png",
+      "size_px": [
+        252,
+        88
+      ],
+      "bytes": 8285,
+      "output_sha256": "89a945ac959b11581ec6c434e4f5a1c9d3867d40cb1eb9cea8a65e15b7583fc5"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/btn_team_manage_black.png",
+      "source_sha256": "8179c8911290fe451325da6998ff86bccdae8421d5a6fe312094a2618ae27ec5",
+      "output": "public/assets/ui/btn_team_manage_black.png",
+      "size_px": [
+        328,
+        88
+      ],
+      "bytes": 6255,
+      "output_sha256": "8179c8911290fe451325da6998ff86bccdae8421d5a6fe312094a2618ae27ec5"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/btn_story_option.png",
+      "source_sha256": "e94f3fe667152df33f9534a4ee325b686266c57f1c9ba7c0f604aaf95e545474",
+      "output": "public/assets/ui/btn_story_option.png",
+      "size_px": [
+        998,
+        104
+      ],
+      "bytes": 67442,
+      "output_sha256": "e94f3fe667152df33f9534a4ee325b686266c57f1c9ba7c0f604aaf95e545474"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/corner_triangle.png",
+      "source_sha256": "a524dd5e9a1ed89fab5bbe8d92037aff83c1c27c8bf8b4bbc24223ad663c4489",
+      "output": "public/assets/ui/corner_triangle.png",
+      "size_px": [
+        20,
+        20
+      ],
+      "bytes": 185,
+      "output_sha256": "a524dd5e9a1ed89fab5bbe8d92037aff83c1c27c8bf8b4bbc24223ad663c4489"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/diagonal_stripe.png",
+      "source_sha256": "529730efcfe712e8841e0f60c17a40458d289c7696646f9fe758ea0c40ca6eb5",
+      "output": "public/assets/ui/diagonal_stripe.png",
+      "size_px": [
+        300,
+        24
+      ],
+      "bytes": 3400,
+      "output_sha256": "529730efcfe712e8841e0f60c17a40458d289c7696646f9fe758ea0c40ca6eb5"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/diagonal_stripe_bold.png",
+      "source_sha256": "f79a08ea8143aa5bc0f32981fac5922c48bd87b12a332dfc87e3c3268533e6c2",
+      "output": "public/assets/ui/diagonal_stripe_bold.png",
+      "size_px": [
+        480,
+        24
+      ],
+      "bytes": 7164,
+      "output_sha256": "f79a08ea8143aa5bc0f32981fac5922c48bd87b12a332dfc87e3c3268533e6c2"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/deco_reticle.png",
+      "source_sha256": "6bdb63118ee8a952f6b578dea40bd7d81524896db010e63b3ab439558ad6b207",
+      "output": "public/assets/ui/deco_reticle.png",
+      "size_px": [
+        300,
+        328
+      ],
+      "bytes": 14249,
+      "output_sha256": "6bdb63118ee8a952f6b578dea40bd7d81524896db010e63b3ab439558ad6b207"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/deco_arrow_line.png",
+      "source_sha256": "c157c7146fa27ca9f15220af8523cbf2a8fbcd1727813fe47b0b9143809aefbe",
+      "output": "public/assets/ui/deco_arrow_line.png",
+      "size_px": [
+        31,
+        54
+      ],
+      "bytes": 750,
+      "output_sha256": "c157c7146fa27ca9f15220af8523cbf2a8fbcd1727813fe47b0b9143809aefbe"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/deco_cross_marks.png",
+      "source_sha256": "12c555a14ff09b49c55bbc7252dd0b9aaf06fdaecc3acc397033b20a0172c97b",
+      "output": "public/assets/ui/deco_cross_marks.png",
+      "size_px": [
+        12,
+        87
+      ],
+      "bytes": 126,
+      "output_sha256": "12c555a14ff09b49c55bbc7252dd0b9aaf06fdaecc3acc397033b20a0172c97b"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/divider_line.png",
+      "source_sha256": "1faed383dc873ea66de4ec1215d0ad2bdd7cc2c97dc5db504cd2c1636e50a764",
+      "output": "public/assets/ui/divider_line.png",
+      "size_px": [
+        920,
+        10
+      ],
+      "bytes": 3967,
+      "output_sha256": "1faed383dc873ea66de4ec1215d0ad2bdd7cc2c97dc5db504cd2c1636e50a764"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/panel_dark.png",
+      "source_sha256": "d0d16c6c87ef3ec95838f865bee8bf7d4cab3caf5a147388fc09ac490a0548e5",
+      "output": "public/assets/ui/panel_dark.png",
+      "size_px": [
+        128,
+        128
+      ],
+      "bytes": 4180,
+      "output_sha256": "d0d16c6c87ef3ec95838f865bee8bf7d4cab3caf5a147388fc09ac490a0548e5"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/ring_off.png",
+      "source_sha256": "b40bcd9f51be18ba9d2a0a4b87bfa203730a522de8920f668b3bac9c3313abcd",
+      "output": "public/assets/ui/ring_off.png",
+      "size_px": [
+        72,
+        72
+      ],
+      "bytes": 4932,
+      "output_sha256": "b40bcd9f51be18ba9d2a0a4b87bfa203730a522de8920f668b3bac9c3313abcd"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/ring_on.png",
+      "source_sha256": "38dd3cab506f350c8b6763ad11d259190e818e836c5543315d9b78b47b9dd19f",
+      "output": "public/assets/ui/ring_on.png",
+      "size_px": [
+        136,
+        106
+      ],
+      "bytes": 10245,
+      "output_sha256": "38dd3cab506f350c8b6763ad11d259190e818e836c5543315d9b78b47b9dd19f"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/bg_top_menu_btn.png",
+      "source_sha256": "f4ffb88b91ca3da4df055911d1536d98c25e5d3655009420d3af3248f17aab13",
+      "output": "public/assets/ui/bg_top_menu_btn.png",
+      "size_px": [
+        52,
+        52
+      ],
+      "bytes": 1904,
+      "output_sha256": "f4ffb88b91ca3da4df055911d1536d98c25e5d3655009420d3af3248f17aab13"
+    },
+    {
+      "kind": "game_ui_sprite",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/progress_fill.png",
+      "source_sha256": "042c21fef80387b910ca3689be93b8fba1289eb533aab361aac9693705455846",
+      "output": "public/assets/ui/progress_fill.png",
+      "size_px": [
+        300,
+        6
+      ],
+      "bytes": 343,
+      "output_sha256": "042c21fef80387b910ca3689be93b8fba1289eb533aab361aac9693705455846"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_back.png",
+      "source_sha256": "2eb9b0979ee32c1ce42b58b098f8429308ac1a930fdd7d3350a69c707a66c602",
+      "output": "public/assets/ui/icons/icon_back.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 759,
+      "output_sha256": "2eb9b0979ee32c1ce42b58b098f8429308ac1a930fdd7d3350a69c707a66c602"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_chat.png",
+      "source_sha256": "58c20d84d32455516ced9abfef2fdb432f3bd36853a30b8dc64febf20240df3a",
+      "output": "public/assets/ui/icons/icon_chat.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 504,
+      "output_sha256": "58c20d84d32455516ced9abfef2fdb432f3bd36853a30b8dc64febf20240df3a"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_check.png",
+      "source_sha256": "ee8949a31de3474b01f11b750f693b34a795f541a3a2399670e65c3588df93d5",
+      "output": "public/assets/ui/icons/icon_check.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 823,
+      "output_sha256": "ee8949a31de3474b01f11b750f693b34a795f541a3a2399670e65c3588df93d5"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_check_glow.png",
+      "source_sha256": "ea149273d09823768bb65bdff2a002ed4a2a95726d45b7b023c76bf048774742",
+      "output": "public/assets/ui/icons/icon_check_glow.png",
+      "size_px": [
+        70,
+        60
+      ],
+      "bytes": 3533,
+      "output_sha256": "ea149273d09823768bb65bdff2a002ed4a2a95726d45b7b023c76bf048774742"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_copy.png",
+      "source_sha256": "c4bb59d9af232adae1a2637af7166735c544eed3174baa307de8a214a5e42172",
+      "output": "public/assets/ui/icons/icon_copy.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 811,
+      "output_sha256": "c4bb59d9af232adae1a2637af7166735c544eed3174baa307de8a214a5e42172"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_folder.png",
+      "source_sha256": "a9189b52c21a3121eaf44c0278d805b8bd0160575c2912366339b3283a6a9a23",
+      "output": "public/assets/ui/icons/icon_folder.png",
+      "size_px": [
+        50,
+        50
+      ],
+      "bytes": 473,
+      "output_sha256": "a9189b52c21a3121eaf44c0278d805b8bd0160575c2912366339b3283a6a9a23"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_gift.png",
+      "source_sha256": "ba856fb590deea1f9497a64de4e2a9fd75df4ccbf3e37b1134c29b176ab294b8",
+      "output": "public/assets/ui/icons/icon_gift.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 520,
+      "output_sha256": "ba856fb590deea1f9497a64de4e2a9fd75df4ccbf3e37b1134c29b176ab294b8"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_home.png",
+      "source_sha256": "d503234cb3233ccef03249dfcbd62a0ecb1f2a305c0213b5df03964b8abab589",
+      "output": "public/assets/ui/icons/icon_home.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 353,
+      "output_sha256": "d503234cb3233ccef03249dfcbd62a0ecb1f2a305c0213b5df03964b8abab589"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_info.png",
+      "source_sha256": "8f0738ea47fec7ade81ac6ffc1232f926346c355034dc193384b57916df6cc92",
+      "output": "public/assets/ui/icons/icon_info.png",
+      "size_px": [
+        34,
+        34
+      ],
+      "bytes": 519,
+      "output_sha256": "8f0738ea47fec7ade81ac6ffc1232f926346c355034dc193384b57916df6cc92"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_language.png",
+      "source_sha256": "f1bc4f1c919da3423759bea16e0f3951c4da628d90816b62798019d8a3dde5ce",
+      "output": "public/assets/ui/icons/icon_language.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 1738,
+      "output_sha256": "f1bc4f1c919da3423759bea16e0f3951c4da628d90816b62798019d8a3dde5ce"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_link.png",
+      "source_sha256": "c2f8ab339d3020ebe33265a16c442843bac32da3a0128eee0d847a6a408c99dd",
+      "output": "public/assets/ui/icons/icon_link.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 1665,
+      "output_sha256": "c2f8ab339d3020ebe33265a16c442843bac32da3a0128eee0d847a6a408c99dd"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_lock.png",
+      "source_sha256": "902b5d8e63c5e271daf421fc6352a0e811baeee933a1e43bf51dc437d03c898f",
+      "output": "public/assets/ui/icons/icon_lock.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 677,
+      "output_sha256": "902b5d8e63c5e271daf421fc6352a0e811baeee933a1e43bf51dc437d03c898f"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_notice.png",
+      "source_sha256": "41043a36abb873fef0cd94f33d2afb4cecbf713b001976d9e70a414804b125ce",
+      "output": "public/assets/ui/icons/icon_notice.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 894,
+      "output_sha256": "41043a36abb873fef0cd94f33d2afb4cecbf713b001976d9e70a414804b125ce"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_play.png",
+      "source_sha256": "7c8ad050a728dceae94a4d44e298d7268b300a4c17c58ddb5844825744471263",
+      "output": "public/assets/ui/icons/icon_play.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 656,
+      "output_sha256": "7c8ad050a728dceae94a4d44e298d7268b300a4c17c58ddb5844825744471263"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_reset.png",
+      "source_sha256": "2892941e86ce7baa610ee800d110f29fdf7f014cc9b98058bffc5af6847d1769",
+      "output": "public/assets/ui/icons/icon_reset.png",
+      "size_px": [
+        32,
+        32
+      ],
+      "bytes": 780,
+      "output_sha256": "2892941e86ce7baa610ee800d110f29fdf7f014cc9b98058bffc5af6847d1769"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_setting.png",
+      "source_sha256": "f20597da020fbd0217fbc6d4fed9fb7d73906244509406bee98f169aafac4586",
+      "output": "public/assets/ui/icons/icon_setting.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 1093,
+      "output_sha256": "f20597da020fbd0217fbc6d4fed9fb7d73906244509406bee98f169aafac4586"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_shield.png",
+      "source_sha256": "e278afed1860368b71864512aa81bed2b06740e23a18d0e7fea4c08ce1c1d183",
+      "output": "public/assets/ui/icons/icon_shield.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 7069,
+      "output_sha256": "e278afed1860368b71864512aa81bed2b06740e23a18d0e7fea4c08ce1c1d183"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_unlock.png",
+      "source_sha256": "c835f71ed796b22ebd72b13ff3f7e9e45c5d6c879726c9e47434534b8a18768e",
+      "output": "public/assets/ui/icons/icon_unlock.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 659,
+      "output_sha256": "c835f71ed796b22ebd72b13ff3f7e9e45c5d6c879726c9e47434534b8a18768e"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_update.png",
+      "source_sha256": "4029cd3b903fc3643db6ebbceef0bd193fe7fed77f46610b9b8f85f16df84376",
+      "output": "public/assets/ui/icons/icon_update.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 858,
+      "output_sha256": "4029cd3b903fc3643db6ebbceef0bd193fe7fed77f46610b9b8f85f16df84376"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_warning.png",
+      "source_sha256": "88f966b9ffc34f934fda64c8cadfdbbc551cd70afeaf3052c528afb57ff513c6",
+      "output": "public/assets/ui/icons/icon_warning.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 1676,
+      "output_sha256": "88f966b9ffc34f934fda64c8cadfdbbc551cd70afeaf3052c528afb57ff513c6"
+    },
+    {
+      "kind": "game_ui_icon",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/game_ui/icons/icon_wifi.png",
+      "source_sha256": "979fdf9378dbfe7c9b8025f627b9a895df6db730e19aec77f2035aecd56408bf",
+      "output": "public/assets/ui/icons/icon_wifi.png",
+      "size_px": [
+        60,
+        60
+      ],
+      "bytes": 1419,
+      "output_sha256": "979fdf9378dbfe7c9b8025f627b9a895df6db730e19aec77f2035aecd56408bf"
+    },
+    {
+      "kind": "game_font",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/fonts/NotoSans.ttf",
+      "source_sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "output": "public/assets/fonts/NotoSans.ttf",
+      "bytes": 2049096,
+      "output_sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+    },
+    {
+      "kind": "game_font",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/fonts/Notosans_LICENSE.txt",
+      "source_sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "output": "public/assets/fonts/Notosans_LICENSE.txt",
+      "bytes": 4396,
+      "output_sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+    },
+    {
+      "kind": "game_font",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/fonts/RobotoCondensed.ttf",
+      "source_sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0",
+      "output": "public/assets/fonts/RobotoCondensed.ttf",
+      "bytes": 371616,
+      "output_sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0"
+    },
+    {
+      "kind": "game_font",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/fonts/RobotoCondensed_OFL.txt",
+      "source_sha256": "0e4cc6ece88573545be2ed25835363662a6182ba4a4c1b5c8feda52add30e8a6",
+      "output": "public/assets/fonts/RobotoCondensed_OFL.txt",
+      "bytes": 4393,
+      "output_sha256": "0e4cc6ece88573545be2ed25835363662a6182ba4a4c1b5c8feda52add30e8a6"
+    },
+    {
+      "kind": "game_font",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/fonts/CznSansJP.ttf",
+      "source_sha256": "d6cdae5664d54306240bc7fa81f1059178cd0ddaf9f258616e5ce79924072366",
+      "output": "public/assets/fonts/CznSansJP.ttf",
+      "bytes": 1937872,
+      "output_sha256": "d6cdae5664d54306240bc7fa81f1059178cd0ddaf9f258616e5ce79924072366"
+    },
+    {
+      "kind": "game_font",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/fonts/CznSansJP_OFL.txt",
+      "source_sha256": "0b171e09d6627bae341df2ff69faf39761374b4b9c4a3293a411b71cfe497a2f",
+      "output": "public/assets/fonts/CznSansJP_OFL.txt",
+      "bytes": 485,
+      "output_sha256": "0b171e09d6627bae341df2ff69faf39761374b4b9c4a3293a411b71cfe497a2f"
+    }
+  ]
+}

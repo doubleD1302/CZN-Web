@@ -1,0 +1,27 @@
+{
+  "name": "czn-viethoa-web-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cổng tải Launcher Việt hóa Chaos Zero Nightmare (Windows & Android Local ADB), đồng bộ trực tiếp từ GitHub Releases và sử dụng tài nguyên gốc của game.",
+  "scripts": {
+    "sync:github": "node scripts/sync-github.mjs",
+    "sync:assets": "python scripts/prepare-game-assets.py",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run --pool=threads --maxWorkers=1"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
