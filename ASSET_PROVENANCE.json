@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T08:12:11.624225+07:00",
+  "generated_at": "2026-12-23T22:06:29.456068+07:00",
   "read_only_game_archive": true,
   "manifest_ssra_sha256": "fda09b1cea121ff764de53d11ec3f754402db2ed83679528ee24e83d291eb34c",
   "asset_count": 58,
-  "total_bytes": 6762625,
+  "total_bytes": 7323843,
   "assets": [
     {
       "kind": "ssra_decoded_art",
@@ -206,27 +206,29 @@
     },
     {
       "kind": "hero_keyart",
-      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/anniversary_landscape.jpg",
-      "source_sha256": "2297279672e943ea6cc05c56f384fdc78bafc920444ba3d303ec49e6e6905ee8",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/bg_main.webp",
+      "source_sha256": "4617b97365c50cc07c80e8c2571de4d1444426c056600631f149660e3e53ecba",
       "output": "public/assets/art/hero-keyart.webp",
       "size_px": [
-        1920,
-        1080
+        2560,
+        962
       ],
-      "bytes": 390606,
-      "output_sha256": "b7f574e98d4a3139cef7fea31ae710d0fef08d5f57a710245d5f62fa6f33d4c4"
+      "bytes": 1005380,
+      "output_sha256": "4617b97365c50cc07c80e8c2571de4d1444426c056600631f149660e3e53ecba",
+      "origin": "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp"
     },
     {
       "kind": "hero_keyart",
-      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/anniversary_portrait.png",
-      "source_sha256": "6305b8fc46dd7e39836eb24bf7da5dc485027b81bf566ac964cc086cc81340f0",
+      "source": "CZN_VietHoa_Project/czn_android_localadb/assets/bg_main_mobile.webp",
+      "source_sha256": "97ce21e4b0449dbe634da18cb367630eed8ccc38a6a503407148638ca7645f5e",
       "output": "public/assets/art/hero-portrait.webp",
       "size_px": [
-        941,
-        1672
+        720,
+        1084
       ],
-      "bytes": 412056,
-      "output_sha256": "9af80b03727a219bf64f006e6fcbb521ead0e953f16b812f522564efd165e4c2"
+      "bytes": 358500,
+      "output_sha256": "97ce21e4b0449dbe634da18cb367630eed8ccc38a6a503407148638ca7645f5e",
+      "origin": "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main_mobile.webp"
     },
     {
       "kind": "brand_icon",

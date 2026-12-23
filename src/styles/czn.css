@@ -938,17 +938,22 @@ button {
     scale(1.01);
 }
 
+.czn-hero-art-layer picture,
 .czn-hero-img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 22%;
-  filter: saturate(0.95) contrast(1.06);
 }
 
-.czn-hero-img--mobile {
-  display: none;
-  object-position: center 14%;
+.czn-hero-img {
+  object-fit: cover;
+  object-position: 24% center;
+}
+
+@media (orientation: landscape) and (max-width: 1100px) {
+  .czn-hero-img {
+    object-position: 33% center;
+  }
 }
 
 .czn-hero-scrim {
@@ -958,9 +963,9 @@ button {
     linear-gradient(
       92deg,
       rgba(7, 8, 10, 0.96) 0%,
-      rgba(7, 8, 10, 0.84) 38%,
-      rgba(7, 8, 10, 0.36) 66%,
-      rgba(7, 8, 10, 0.62) 100%
+      rgba(7, 8, 10, 0.78) 35%,
+      rgba(7, 8, 10, 0.10) 66%,
+      rgba(7, 8, 10, 0.32) 100%
     ),
     linear-gradient(180deg, rgba(7, 8, 10, 0.44) 0%, rgba(7, 8, 10, 0.08) 44%, var(--czn-void) 99%);
 }
@@ -2888,14 +2893,6 @@ button {
     padding-bottom: 24px;
   }
 
-  .czn-hero-img--desktop {
-    display: none;
-  }
-
-  .czn-hero-img--mobile {
-    display: block;
-  }
-
   .czn-hero-scrim {
     background: linear-gradient(
       180deg,
@@ -3067,5 +3064,37 @@ button {
   .czn-stage-ornament,
   .czn-footer-astrolabe {
     transform: none !important;
+  }
+}
+
+/* Keep the portrait illustration visible above the download controls. */
+@media (orientation: portrait) {
+  .czn-hero {
+    --art-height: clamp(415px, 118vw, 640px);
+    padding-top: calc(var(--art-height) * 0.61);
+  }
+
+  .czn-hero-art-layer {
+    inset: 0 -4% auto;
+    height: var(--art-height);
+    mask-image: linear-gradient(#000 55%, transparent 100%);
+  }
+
+  .czn-hero-img {
+    object-position: 38.5% 43%;
+  }
+
+  .czn-hero-scrim {
+    background: linear-gradient(180deg, rgba(7, 8, 10, 0.54), transparent 125px,
+      transparent calc(var(--art-height) * 0.43), rgba(7, 8, 10, 0.85) calc(var(--art-height) * 0.7));
+  }
+
+  .czn-hero-copy {
+    gap: 15px;
+  }
+
+  .czn-hero-kicker {
+    letter-spacing: 0.08em;
+    font-size: 11px;
   }
 }

@@ -162,16 +162,10 @@ export function HeroSection({
     >
       <div className="czn-hero-backdrop" aria-hidden="true">
         <div className="czn-hero-art-layer">
-          <img
-            src="./assets/art/hero-keyart.webp"
-            alt=""
-            className="czn-hero-img czn-hero-img--desktop"
-          />
-          <img
-            src="./assets/art/hero-portrait.webp"
-            alt=""
-            className="czn-hero-img czn-hero-img--mobile"
-          />
+          <picture>
+            <source media="(orientation: portrait)" srcSet="./assets/art/hero-portrait.webp?v=97ce21e4" />
+            <img src="./assets/art/hero-keyart.webp?v=4617b973" alt="" className="czn-hero-img" />
+          </picture>
         </div>
         <div className="czn-hero-scrim" />
         <div className="czn-hero-rift-glow" />
@@ -236,8 +230,8 @@ export function HeroSection({
           <div className="czn-ink-ribbon czn-enter czn-enter--4">
             <GameIcon name="language" size={16} className="czn-ink-ribbon-icon" />
             <span>
-              Cài xong, vào Cài đặt trong game đổi ngôn ngữ chữ sang{' '}
-              <span className="jp-text">日本語</span> để hiện Tiếng Việt.
+              Để đọc tiếng Việt, chọn ngôn ngữ văn bản là English hoặc{' '}
+              <span className="jp-text">日本語</span>.
             </span>
           </div>
         </div>

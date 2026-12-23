@@ -2,14 +2,14 @@
   "schema": 1,
   "repository": "doubleD1302/CZN-VH",
   "tagName": "releases-1.0",
-  "releaseName": "2.3.2",
+  "releaseName": "2.3.3",
   "htmlUrl": "https://github.com/doubleD1302/CZN-VH/releases/tag/releases-1.0",
   "publishedAt": "2026-10-15T16:20:31Z",
-  "lastUpdatedAt": "2026-12-15T11:04:23Z",
-  "syncedAt": "2026-12-15T11:20:44.058Z",
-  "releaseBody": "Bản cập nhật Việt hóa 2.3.2 cho PC và Android đã sẵn sàng:\n\n- Bản Việt hóa 2.3.2: Xác nhận và cập nhật gói bản dịch tương thích bản cập nhật game ngày 15/12 trên cả Windows và Android, hỗ trợ cả Tiếng Anh mặc định lẫn Tiếng Nhật (日本語). Tên thẻ bài và kỹ năng giữ nguyên tiếng Anh; đợt cập nhật game này không có thêm chữ mới.\n- Ứng dụng Android 1.9.13 (Shizuku & Local ADB): Giữ nguyên, không cần cài lại ứng dụng; mở ứng dụng tải gói dịch 2.3.2 rồi bấm cài lại nếu game vừa cập nhật.\n- Ứng dụng Windows 2.1.30: Giữ nguyên, tự động tải bản dịch 2.3.2 ngay trong ứng dụng.\n- Lưu ý & hỗ trợ: Hiện tại mình không còn cài sẵn game nên không thể tự biết khi nào game cập nhật. Nếu bản Việt hóa đã cũ hoặc gặp lỗi khi chơi, bạn vui lòng nhắn báo qua [Facebook](https://www.facebook.com/datnguyen.kei/) để mình cập nhật và khắc phục sớm nhé!",
-  "translationVersion": "2.3.2",
-  "snapshotVersion": "2.3.2",
+  "lastUpdatedAt": "2026-12-23T14:51:51Z",
+  "syncedAt": "2026-12-23T15:06:48.393Z",
+  "releaseBody": "Bản Việt hóa 2.3.3 đã sẵn sàng cho bản cập nhật game ngày 23/12.\n\n- Chương 7: Đã có tiếng Việt cho cả truyện chính và truyện phụ. Mình cũng đã chỉnh lời thoại và bổ sung tin nhắn, các đoạn tư vấn và trò chuyện với nhân vật.\n- Thẻ bài và Quả cầu Zero: Mình đã chỉnh mô tả thẻ bài, trang bị và hiệu ứng, sửa phần giải thích về xác suất gặp Cửa hàng Dellang.\n- Nhiệm vụ và vật phẩm: Bổ sung tiếng Việt cho mục tiêu nhiệm vụ, thành tích, hướng dẫn, mô tả vật phẩm và tên món ăn.\n- Windows và Android: Cập nhật game, đóng game rồi mở ứng dụng Việt hóa để tải và cài gói dịch. Bạn có thể giữ tiếng Anh hoặc tiếng Nhật, không cần cài lại ứng dụng.\n- Hỗ trợ: Hiện mình không còn cài sẵn game nên không tự biết khi nào game cập nhật. Nếu bản Việt hóa đã cũ hoặc bạn gặp lỗi, bạn nhắn mình qua [Facebook](https://www.facebook.com/datnguyen.kei/) để mình cập nhật và khắc phục sớm nhé!",
+  "translationVersion": "2.3.3",
+  "snapshotVersion": "2.3.3",
   "windows": {
     "platform": "windows",
     "variant": "Windows PC",
@@ -19,18 +19,18 @@
     "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_VietHoa_Windows_2.1.30.exe",
     "size": 118650368,
     "sha256": "995bcfd302ba4326c85bae81c3b9c0aa24df312c24e18524b0e7fc5dc27db831",
-    "downloadCount": 51,
+    "downloadCount": 80,
     "updatedAt": "2026-12-05T02:19:04Z",
     "channelSigned": true,
     "translationPack": {
-      "version": "2.3.2",
-      "code": 20302,
-      "fileName": "CZN_Windows_Translation_v2.3.2.zip",
-      "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_Windows_Translation_v2.3.2.zip",
-      "size": 66553803,
-      "sha256": "e50f33f2f615d7afd371f63bea65a96abd4f558f9e859c75dbe6c831754eab9b",
-      "downloadCount": 0,
-      "updatedAt": "2026-12-15T11:04:23Z"
+      "version": "2.3.3",
+      "code": 20303,
+      "fileName": "CZN_Windows_Translation_v2.3.3.zip",
+      "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_Windows_Translation_v2.3.3.zip",
+      "size": 71822782,
+      "sha256": "e1157f954070694a07048c2675ffd41eb9bb9315e59c6156748d46898b68dfe0",
+      "downloadCount": 2,
+      "updatedAt": "2026-12-23T14:51:51Z"
     }
   },
   "androidLocalAdb": {
@@ -43,31 +43,31 @@
     "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_VietHoa_LocalADB_v1.9.13.apk",
     "size": 147577015,
     "sha256": "c7656094fba0ba294abedf901c4a20f4e7bc864bca30f5d44da52b072749a79f",
-    "downloadCount": 200,
+    "downloadCount": 247,
     "updatedAt": "2026-12-07T11:30:54Z",
     "channelSigned": true,
     "translationPack": {
-      "version": "2.3.2",
-      "code": 20302,
-      "fileName": "CZN_Android_v2.3.2.cznpatch",
-      "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_Android_v2.3.2.cznpatch",
-      "size": 52423028,
-      "sha256": "c386c10c718aa37608b3f5dd1a8d07b880f37524af659f0cc16a37f27db21352",
-      "downloadCount": 1,
-      "updatedAt": "2026-12-15T11:03:38Z"
+      "version": "2.3.3",
+      "code": 20303,
+      "fileName": "CZN_Android_v2.3.3.cznpatch",
+      "downloadUrl": "https://github.com/doubleD1302/CZN-VH/releases/download/releases-1.0/CZN_Android_v2.3.3.cznpatch",
+      "size": 58334436,
+      "sha256": "77d95c503d47395381d4edcf26a7833169d46a9f1767146b658a87ac5d2e1b42",
+      "downloadCount": 2,
+      "updatedAt": "2026-12-23T14:51:28Z"
     }
   },
   "notice": {
     "enabled": true,
-    "id": "notice-20261215-v232-r1",
-    "title": "Bản Việt hóa 2.3.2 — hỗ trợ bản cập nhật game ngày 15/12!",
-    "body": "Bản Việt hóa 2.3.2 cho PC và Android đã sẵn sàng!\n\n• Hỗ trợ bản cập nhật game ngày 15/12: Tương thích cả Tiếng Anh mặc định lẫn Tiếng Nhật (日本語). Nếu game vừa cập nhật và mất tiếng Việt, bạn chỉ cần cập nhật bản dịch 2.3.2 rồi bấm cài lại là xong, không cần đổi ngôn ngữ game.\n• Không cần cài lại ứng dụng: Ứng dụng Android 1.9.13 và ứng dụng Windows 2.1.30 đều giữ nguyên, tự tải trực tiếp gói bản dịch 2.3.2 ngay trong ứng dụng.\n\nLưu ý: Hiện tại mình không còn cài sẵn game nên không thể tự biết khi nào game cập nhật. Nếu bản Việt hóa đã cũ hoặc gặp lỗi khi chơi, bạn vui lòng nhắn báo để mình cập nhật và khắc phục sớm nhé!\n\nBáo lỗi & hỗ trợ trực tiếp: [Facebook](https://www.facebook.com/datnguyen.kei/)\nTải trực tiếp khi cập nhật tự động gặp lỗi: https://github.com/doubleD1302/CZN-VH/releases/latest",
-    "updatedAt": "2026-12-15T11:00:00.000Z"
+    "id": "notice-20261223-v233-r1",
+    "title": "Việt hóa 2.3.3 đã có truyện chính và truyện phụ Chương 7",
+    "body": "Bạn có thể đọc Chương 7 bằng tiếng Việt trên Windows và Android.\n\n• Bản này bổ sung cả truyện chính lẫn truyện phụ, cùng tin nhắn và các đoạn trò chuyện với nhân vật.\n• Mình đã chỉnh lời thoại, cập nhật mô tả thẻ bài và sửa phần giải thích về xác suất gặp Cửa hàng Dellang trong Quả cầu Zero.\n\nHãy cập nhật game, đóng game rồi mở ứng dụng Việt hóa để tải và cài bản dịch 2.3.3. Bạn có thể giữ tiếng Anh hoặc tiếng Nhật, không cần cài lại ứng dụng.\n\nHiện mình không còn cài sẵn game nên không tự biết khi nào game cập nhật. Nếu bản Việt hóa đã cũ hoặc bạn gặp lỗi, bạn nhắn mình qua [Facebook](https://www.facebook.com/datnguyen.kei/) để mình cập nhật và khắc phục sớm nhé!",
+    "updatedAt": "2026-12-23T14:45:02.119Z"
   },
   "progress": {
-    "textApplied": 115668,
-    "storyApplied": 77623,
+    "textApplied": 120156,
+    "storyApplied": 79865,
     "sourceNeedsReview": 0
   },
-  "translationSnapshotSha256": "3f747edd231378f3a2e7dca5b4646a3b291a468866f52730afb82e78cd32d077"
+  "translationSnapshotSha256": "f1b3148ea066883f91883de31a6840265e19a3a58244b2167cef2a6db29655bb"
 }

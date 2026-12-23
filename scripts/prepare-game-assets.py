@@ -173,27 +173,27 @@ def main() -> None:
         })
         print(f"RAW  -> {rel_out:36s} ({dst.stat().st_size:,} B)")
 
-    # 2. Convert hero key art (landscape & portrait) to crisp WebP
-    for src_name, rel_out, quality in [
-        ("anniversary_landscape.jpg", "art/hero-keyart.webp", 90),
-        ("anniversary_portrait.png", "art/hero-portrait.webp", 88),
+    # Keep the official portrait and landscape files identical across clients.
+    for src_name, rel_out in [
+        ("bg_main.webp", "art/hero-keyart.webp"),
+        ("bg_main_mobile.webp", "art/hero-portrait.webp"),
     ]:
         src = ANDROID_ASSETS / src_name
         dst = ASSETS_OUT / rel_out
         dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, dst)
         with Image.open(src) as im:
-            im.convert("RGB").save(dst, format="WEBP", quality=quality, method=6)
             dims = list(im.size)
         provenance.append({
             "kind": "hero_keyart",
             "source": f"CZN_VietHoa_Project/czn_android_localadb/assets/{src_name}",
+            "origin": f"https://static-pubcomm.onstove.com/live/czn/brand/images/common/{src_name}",
             "source_sha256": sha256_file(src),
             "output": f"public/assets/{rel_out}",
             "size_px": dims,
             "bytes": dst.stat().st_size,
             "output_sha256": sha256_file(dst),
         })
-        print(f"ART  -> {rel_out:36s} {dims[0]}x{dims[1]} ({dst.stat().st_size:,} B)")
 
     # 3. Brand icon, favicon, and companion chibi
     app_icon_src = ANDROID_ASSETS / "app_icon.png"

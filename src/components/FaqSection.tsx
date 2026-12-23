@@ -4,7 +4,7 @@ import { useScrollReveal } from '../hooks/useMotion';
 const FAQ_ITEMS = [
   {
     q: 'Cài xong vẫn thấy tiếng Anh hoặc tiếng Nhật thì chỉnh ở đâu?',
-    a: 'Game chưa có mục Tiếng Việt riêng nên bản dịch được gán vào mục Tiếng Nhật. Bạn mở game → vào Cài đặt (hình bánh răng) → Ngôn ngữ văn bản → chọn 日本語 (Tiếng Nhật) để hiện Tiếng Việt. Phần lồng tiếng vẫn chỉnh tự do theo ý muốn.',
+    a: 'Trong Cài đặt → Ngôn ngữ văn bản, chọn English (tiếng Anh) hoặc 日本語 (tiếng Nhật). Nếu vẫn thấy chữ gốc, hãy đóng game, mở ứng dụng Việt hóa và bấm Cài Tiếng Việt. Phần lồng tiếng vẫn chỉnh tự do theo ý muốn.',
   },
   {
     q: 'Cài trên Android có cần Root máy, cắm máy tính hay cài thêm ứng dụng phụ không?',
@@ -28,7 +28,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Muốn gỡ Tiếng Việt để về bản gốc thì làm thế nào?',
-    a: 'Trước khi cài, ứng dụng luôn tự sao lưu dữ liệu gốc của bạn. Bạn mở ứng dụng → vào mục Thiết lập → bấm "Khôi phục bản gốc" để đưa game về nguyên bản tiếng Nhật.',
+    a: 'Trước khi cài, ứng dụng luôn tự sao lưu dữ liệu gốc của bạn. Bạn mở ứng dụng → vào mục Thiết lập → bấm "Khôi phục bản gốc" để đưa game về ngôn ngữ ban đầu.',
   },
 ];
 

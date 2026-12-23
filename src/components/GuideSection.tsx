@@ -17,12 +17,12 @@ interface GuideStep {
 const WINDOWS_STEPS: GuideStep[] = [
   {
     num: '01',
-    title: 'Tải sẵn gói Tiếng Nhật trong game (chỉ làm lần đầu)',
+    title: 'Chọn tiếng Anh hoặc tiếng Nhật trong game',
     bullets: [
-      'Mở Chaos Zero Nightmare → vào Cài đặt (hình bánh răng) → Ngôn ngữ văn bản → chọn 日本語 (Tiếng Nhật).',
+      'Mở Chaos Zero Nightmare → vào Cài đặt (hình bánh răng) → Ngôn ngữ văn bản → chọn English (tiếng Anh) hoặc 日本語 (tiếng Nhật).',
       'Chờ game tải xong gói ngôn ngữ (khoảng 1 phút), sau đó tắt hẳn game.',
     ],
-    note: 'Nếu trước đó bạn đã để sẵn Tiếng Nhật trong game thì chỉ cần tắt game và chuyển sang bước 2.',
+    note: 'Nếu đang dùng tiếng Anh hoặc tiếng Nhật, bạn chỉ cần đóng game và chuyển sang bước 2.',
   },
   {
     num: '02',
@@ -45,7 +45,7 @@ const WINDOWS_STEPS: GuideStep[] = [
     num: '04',
     title: 'Mở game và kiểm tra ngôn ngữ',
     bullets: [
-      'Mở lại game như bình thường và giữ ngôn ngữ văn bản là 日本語 (Tiếng Nhật) để hiển thị Tiếng Việt.',
+      'Mở lại game và giữ ngôn ngữ văn bản đã chọn ở bước 1 để đọc tiếng Việt.',
       'Tên thẻ bài và tên kỹ năng được giữ tiếng Anh để bạn dễ tra cứu hướng dẫn chơi.',
     ],
   },
@@ -57,7 +57,7 @@ const ANDROID_STEPS: GuideStep[] = [
     title: 'Chuẩn bị trước khi cài',
     bullets: [
       'Điện thoại cần chạy Android 11 trở lên và đang kết nối Wi-Fi (bước ghép nối lần đầu cần Wi-Fi, không dùng 4G/5G).',
-      'Mở game tải sẵn ngôn ngữ văn bản 日本語 (Tiếng Nhật) trong Cài đặt game, sau đó thoát hẳn game.',
+      'Trong Cài đặt game, chọn ngôn ngữ văn bản là English (tiếng Anh) hoặc 日本語 (tiếng Nhật). Chờ tải xong rồi thoát hẳn game.',
     ],
   },
   {
@@ -91,7 +91,7 @@ const ANDROID_STEPS: GuideStep[] = [
     title: 'Cài Tiếng Việt và vào game',
     bullets: [
       'Quay lại màn hình chính ứng dụng, bấm [ Cài Tiếng Việt ] và chờ khoảng 10–30 giây để ứng dụng tự tải bản dịch và áp dụng.',
-      'Ứng dụng hỗ trợ tự tắt Gỡ lỗi không dây sau khi cài xong. Vào game và giữ ngôn ngữ văn bản là 日本語 (Tiếng Nhật).',
+      'Ứng dụng hỗ trợ tự tắt Gỡ lỗi không dây sau khi cài xong. Vào game và giữ ngôn ngữ văn bản đã chọn ở bước 1.',
     ],
   },
 ];
@@ -256,8 +256,8 @@ export function GuideSection({ defaultTab }: GuideSectionProps) {
         <div className="czn-ink-ribbon czn-ink-ribbon--wide">
           <GameIcon name="language" size={18} className="czn-ink-ribbon-icon" />
           <span>
-            Nhớ đổi ngôn ngữ văn bản trong game sang <span className="jp-text">日本語</span>{' '}
-            (Tiếng Nhật) sau khi cài để game hiển thị Tiếng Việt.
+            Để đọc tiếng Việt, hãy giữ ngôn ngữ văn bản trong game là English hoặc{' '}
+            <span className="jp-text">日本語</span>.
           </span>
         </div>
       </div>

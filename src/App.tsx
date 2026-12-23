@@ -51,7 +51,7 @@ export function App() {
       setFontsReady(true);
     }
 
-    const isMobile = typeof window !== 'undefined' && window.innerWidth <= 780;
+    const isMobile = typeof window !== 'undefined' && window.matchMedia('(orientation: portrait)').matches;
     const heroImg = new Image();
     heroImg.onload = () => {
       if (active) setHeroArtReady(true);
@@ -59,7 +59,7 @@ export function App() {
     heroImg.onerror = () => {
       if (active) setHeroArtReady(true);
     };
-    heroImg.src = isMobile ? './assets/art/hero-portrait.webp' : './assets/art/hero-keyart.webp';
+    heroImg.src = isMobile ? './assets/art/hero-portrait.webp?v=97ce21e4' : './assets/art/hero-keyart.webp?v=4617b973';
 
     return () => {
       active = false;
